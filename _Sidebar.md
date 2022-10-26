@@ -3,6 +3,15 @@
 
 **Casos de uso**
 * [Diagrama Casos de Uso](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagrama-Caso-de-Usos)
+* [Resposta Incêndio](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Incêndio)
+* [Resposta Carga Máxima](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Carga-Máxima)
+* [Selecionar Andar Comum](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-Comum)
+* [Abrir / Fechar Porta](https://github.com/GuilhermeZymberg/Elevadores/wiki/Abrir-Fechar-Porta)
+* [Selecionar Andar VIP](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-VIP)
+* [Gerenciar Usuários](https://github.com/GuilhermeZymberg/Elevadores/wiki/Gerenciar-Usuários)
+* [Resposta Outra Emergência](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Outra-Emergência)
+* [Lógica Transporte Elevador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Lógica-Transporte-Elevador)
+* [Login Usuário Controlador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Login-Usuário-Controlador)
 
 **Classes**
 * [Diagrama de Classes](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagrama-De-Classes)
