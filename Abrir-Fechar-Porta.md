@@ -8,4 +8,4 @@
 
 | Passageiro | Sistema |
 | --- | --- |
-| 1.2. O passageiro solicita que a porta se abra / se mantenha aberta até soltar; | 2.2. O sistema mantém a porta aberta até o passageiro soltar o botão; |
+| 1.1. O passageiro solicita que a porta se abra / se mantenha aberta até soltar; | 2.1. O sistema mantém a porta aberta até o passageiro soltar o botão; |
