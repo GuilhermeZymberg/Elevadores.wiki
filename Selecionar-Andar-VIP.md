@@ -7,4 +7,6 @@
 
 **Fluxo de Exceção**
 
+| Passageiro | Sistema |
+| --- | --- |
 | 1. O passageiro seleciona o andar VIP; | 2. O sistema detecta que o passageiro não é VIP e avisa que o passageiro não pode ir para aquele andar; |
