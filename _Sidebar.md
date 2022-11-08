@@ -22,9 +22,6 @@
 **Diagramas de Estado**
 * [Menu](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Estado)
 
-**Menu Atividades, Componentes e Implantação**
-* [Menu](https://github.com/GuilhermeZymberg/Elevadores/wiki/Menu-Atividade)
-
 **Diagramas de Atividades**
 * [Cliente](https://github.com/GuilhermeZymberg/Elevadores/wiki/Cliente-Atividade)
 
