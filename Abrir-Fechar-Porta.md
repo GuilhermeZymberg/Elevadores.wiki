@@ -1,10 +1,10 @@
-**Fluxo Principal**
+**Fluxo Principal - Fechar Porta**
 
 | Passageiro | Sistema |
 | --- | --- |
 | 1. O passageiro solicita que a porta feche mais rápido; | 2. O sistema verifica se não tem ninguém na porta e fecha a porta se estiver livre; |
 
-**Fluxo Alternativo**
+**Fluxo Alternativo - Abrir Porta**
 
 | Passageiro | Sistema |
 | --- | --- |
