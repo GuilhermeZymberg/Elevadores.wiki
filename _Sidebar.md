@@ -12,6 +12,8 @@
 * [Resposta Outra Emergência](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Outra-Emergência)
 * [Lógica Transporte Elevador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Lógica-Transporte-Elevador)
 * [Login Usuário Controlador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Login-Usuário-Controlador)
+* [Chamar Usuário](https://github.com/GuilhermeZymberg/Elevadores/wiki/Chamar-Usuário)
+* [Exibir Logins](https://github.com/GuilhermeZymberg/Elevadores/wiki/Exibir-Logins)
 
 **Classes**
 * [Diagrama de Classes](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagrama-De-Classes)
