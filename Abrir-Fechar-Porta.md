@@ -2,5 +2,10 @@
 
 | Passageiro | Sistema |
 | --- | --- |
-| 1. O passageiro seleciona o andar; | 2. O sistema envia o elevador correspondente ao andar até o passageiro; |
-| 3. O passageiro embarca no elevador e vai até o andar; | 2. O sistema fecha o elevador e aguarda uma nova chamada; |
+| 1. O passageiro solicita que a porta feche mais rápido; | 2. O sistema verifica se não tem ninguém na porta e fecha a porta se estiver livre; |
+
+**Fluxo Alternativo**
+
+| Passageiro | Sistema |
+| --- | --- |
+| 1. O passageiro solicita que a porta se abra / se mantenha aberta até soltar; | 2. O sistema mantém a porta aberta até o passageiro soltar o botão; |
