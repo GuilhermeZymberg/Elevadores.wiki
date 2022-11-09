@@ -19,6 +19,16 @@
 
 **Diagramas de Sequencias**
 * [Menu](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Sequência)
+* [Resposta Incêndio](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Incêndio-Sequência)
+* [Resposta Carga Máxima](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Carga-Máxima-Sequência)
+* [Selecionar Andar Comum](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-Comum-Sequência)
+* [Abrir / Fechar Porta](https://github.com/GuilhermeZymberg/Elevadores/wiki/Abrir-Fechar-Porta-Sequência)
+* [Selecionar Andar VIP](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-VIP-Sequência)
+* [Gerenciar Usuários](https://github.com/GuilhermeZymberg/Elevadores/wiki/Gerenciar-Usuários-Sequência)
+* [Resposta Outra Emergência](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Outra-Emergência-Sequência)
+* [Login Usuário Controlador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Login-Usuário-Controlador-Sequência)
+* [Chamar Usuário](https://github.com/GuilhermeZymberg/Elevadores/wiki/Chamar-Usuário-Sequência)
+* [Exibir Logins](https://github.com/GuilhermeZymberg/Elevadores/wiki/Exibir-Logins-Sequência)
 
 **Diagramas de Estado**
 * [Menu](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Estado)
