@@ -18,7 +18,6 @@
 * [Diagrama de Classes](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagrama-De-Classes)
 
 **Diagramas de Sequencias**
-* [Menu](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Sequência)
 * [Resposta Incêndio](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Incêndio-Sequência)
 * [Resposta Carga Máxima](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Carga-Máxima-Sequência)
 * [Selecionar Andar Comum](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-Comum-Sequência)
@@ -31,7 +30,7 @@
 * [Exibir Logins](https://github.com/GuilhermeZymberg/Elevadores/wiki/Exibir-Logins-Sequência)
 
 **Diagramas de Estado**
-* [Menu](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Estado)
+* [Estado](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Estado)
 
 **Diagramas de Atividades**
 * [Cliente](https://github.com/GuilhermeZymberg/Elevadores/wiki/Cliente-Atividade)
