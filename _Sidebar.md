@@ -7,7 +7,7 @@
 * [Resposta Carga Máxima](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Carga-Máxima)
 * [Selecionar Andar Comum](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-Comum)
 * [Abrir Porta](https://github.com/GuilhermeZymberg/Elevadores/wiki/Abrir-Porta)
-* [Fechar Porta]((https://github.com/GuilhermeZymberg/Elevadores/wiki/Fechar-Porta)) 
+* [Fechar Porta](https://github.com/GuilhermeZymberg/Elevadores/wiki/Fechar-Porta) 
 * [Selecionar Andar VIP](https://github.com/GuilhermeZymberg/Elevadores/wiki/Selecionar-Andar-VIP)
 * [Gerenciar Usuários](https://github.com/GuilhermeZymberg/Elevadores/wiki/Gerenciar-Usuários)
 * [Resposta Outra Emergência](https://github.com/GuilhermeZymberg/Elevadores/wiki/Resposta-Outra-Emergência)
