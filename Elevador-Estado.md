@@ -1,1 +1,1 @@
-![Elevador drawio](https://user-images.githubusercontent.com/65249150/203234785-b5eba4e8-02cf-4aef-b2f6-decc9fa1e344.png)
+![Elevador drawio](https://user-images.githubusercontent.com/65249150/203444863-5434f866-c4e2-4e15-8607-6236d1728873.png)
