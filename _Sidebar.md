@@ -35,7 +35,7 @@
 * [Elevador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Elevador-Estado)
 * [Usuário](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Estado)
 * [Sensores](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Estado)
-* [Usuário Mestre](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Mestre)
+* [Usuário Mestre](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Mestre-Estado)
 * [Log](https://github.com/GuilhermeZymberg/Elevadores/wiki/Log-Estado)
 
 **Diagramas de Atividades**
