@@ -31,8 +31,11 @@
 * [Exibir Logins](https://github.com/GuilhermeZymberg/Elevadores/wiki/Exibir-Logins-Sequência)
 
 **Diagramas de Estado**
-* [Estado](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagramas-de-Estado)
-
+* [Passageiro](https://github.com/GuilhermeZymberg/Elevadores/wiki/Passageiro-Estado)
+* [Elevador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Elevador-Estado)
+* [Usuário](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Estado)
+* [Sensores](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Estado)
+* [Usuário](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Estado)
 **Diagramas de Atividades**
 * [Cliente](https://github.com/GuilhermeZymberg/Elevadores/wiki/Cliente-Atividade)
 
