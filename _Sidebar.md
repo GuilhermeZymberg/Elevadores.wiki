@@ -39,7 +39,8 @@
 * [Log](https://github.com/GuilhermeZymberg/Elevadores/wiki/Log-Estado)
 
 **Diagramas de Atividades**
-* [Cliente](https://github.com/GuilhermeZymberg/Elevadores/wiki/Cliente-Atividade)
+* [Elevador](https://github.com/GuilhermeZymberg/Elevadores/wiki/Elevador-Atividade)
+* [Usuário](https://github.com/GuilhermeZymberg/Elevadores/wiki/Usuário-Atividade)
 
 **Diagrama de Componentes**
 * [Diagrama](https://github.com/GuilhermeZymberg/Elevadores/wiki/Diagrama-de-Componentes)
