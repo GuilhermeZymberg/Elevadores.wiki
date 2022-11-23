@@ -3,4 +3,10 @@
 | Passageiro | Sistema |
 | --- | --- |
 | 1. O passageiro seleciona o andar; | 2. O sistema envia o elevador correspondente ao andar do passageiro; |
-| 3. O passageiro embarca no elevador e vai até o andar; | 4. O sistema fecha o elevador e aguarda uma nova chamada; |
+| 3. O passageiro embarca no elevador; | 4. O sistema vai até o andar selecionado, fecha o elevador e aguarda uma nova chamada; |
+
+**Fluxo Alternativo: passageiro antes do andar selecionado**
+
+| Passageiro | Sistema |
+| --- | --- |
+| 3. O passageiro embarca no elevador; | 4.1. O sistema fecha o elevador e vai para o passageiro mais próximo; |
