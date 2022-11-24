@@ -1,1 +1,1 @@
-![Caso de Uso drawio](https://user-images.githubusercontent.com/65249150/203665167-ec9c5a97-102f-4e2d-a739-0065ef265fcb.png)
+![Caso de Uso drawio (1)](https://user-images.githubusercontent.com/65249150/203666244-2183906c-1554-4615-b60e-ed2c2f9bac32.png)
